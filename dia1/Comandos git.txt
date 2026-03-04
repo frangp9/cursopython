@@ -1,0 +1,148 @@
+ 1  pdw
+    2  pwd
+    3  ls
+    4  git confing --global user.name "Francisco Gil"
+    5  git config --global user.email "francisco.gp.99@gmail.com"
+    6  git config --list
+    7  git init
+    8  git status
+    9  touch cursos.txt
+   10  git status
+   11  git add.
+   12  git add
+   13  git add .
+   14  git status
+   15  git commit -m "mi primer archivo"
+   16  git log
+   17  touch biografia.txt
+   18  git add .
+   19  stataus
+   20  git status
+   21  git commit
+   22  git status
+   23  git add .
+   24  git status
+   25  clear
+   26  git checkout
+   27  git log
+   28  clear
+   29  git log
+   30  git status
+   31  git add .
+   32  git status
+   33  git restore biografia.txt
+   34  git status
+   35  git log
+   36  touch terceraparte.txt
+   37  git status
+   38  git add .
+   39  git status
+   40  git commit -m "mi segunda version"
+   41  git log
+   42  git reset --hard 605b93
+   43  git status
+   44  clear
+   45  git log
+   46  git branch develop
+   47  git checkout develop
+   48  touch hola.txt
+   49  git checkout main
+   50  git status
+   51  git check out develop
+   52  git checkout develop
+   53  git add .
+   54  git status
+   55  git log
+   56  git checkout main
+   57  git checkout develop
+   58  git checkout main
+   59  git status
+   60  git restore hola.txt
+   61  git checkout develop
+   62  clear
+   63  git add .
+   64  git commit
+   65  git clone https://github.com/frangp9/cursopython.git
+   66  git status
+   67  git status
+   68  git push origin main
+   69  git status
+   70  git add .
+   71  git add .
+   72  ls
+   73  cd cursopython
+   74  git add .
+   75  git clone '/c/Users/franc/OneDrive/Documentos/TECSUP BOOTCAMP/dia1'
+   76  git clone https://github.com/frangp9/cursopython.git
+   77  git add .
+   78  ls
+   79  cd cursopython
+   80  git add .
+   81  git clone https://github.com/frangp9/cursopython.git
+   82  ls
+   83  cs cursopython
+   84  cd cursopython
+   85  git add .
+   86  git clone https://github.com/frangp9/cursopython.git
+   87  git add .
+   88  git config --global user.name "Francisco Gil"
+   89  git config --global user.email "francisco.gp.99@gmail.com"
+   90  git config --list
+   91  pwd
+   92  pwd
+   93  ls
+   94  cd
+   95  ls
+   96  cd d
+   97  mkdir dia1
+   98  pwd
+   99  cd TECSUP BOOOTCAMP
+  100  pwd
+  101  cd BOOTCAMP
+  102  pwd
+  103  ls
+  104  cd ..
+  105  ls
+  106  cd c
+  107  cd BOOTCAMP
+  108  mkdir dia1
+  109  mkdir dia1
+  110  pwd
+  111  git init
+  112  git status
+  113  clear
+  114  touch curso.txt
+  115  git status
+  116  git add .
+  117  git status
+  118  touch biografia.txt
+  119  git status
+  120  git add .
+  121  git status
+  122  git commit -m "primera version"
+  123  git status
+  124  git log
+  125  clear
+  126  git status
+  127  git add .
+  128  git commit -m "segunda version"
+  129  git log
+  130  git checkout 166e53
+  131  git checkout main
+  132  clear
+  133  git log
+  134  git checkout 166e53 -- biografia.txt
+  135  git status
+  136  git add .
+  137  git commit -m "recuperando biografia"
+  138  git log
+  139  clear
+  140  git log
+  141  git log --oneline
+  142  history
+  143  clear
+  144  git branch develop
+  145  git branch
+  146  git checkout develop
+  147  history
+
